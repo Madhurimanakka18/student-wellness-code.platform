@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Student Wellness and Mental Health Monitoring</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Student Wellness and Mental Health Monitoring</h1>
+    </header>
+
+    <main>
+        <section id="checkin-section">
+            <h2>Daily Mood and Wellness Check-in</h2>
+            <form id="checkin-form">
+                <label for="mood-input">How are you feeling today?</label><br />
+                <textarea id="mood-input" name="mood" rows="4" placeholder="Describe your mood and feelings..."></textarea><br />
+                <button type="submit">Submit</button>
+            </form>
+            <div id="recommendations"></div>
+        </section>
+
+        <section id="dashboard-section">
+            <h2>Wellness Trends Dashboard</h2>
+            <canvas id="moodChart" width="400" height="200"></canvas>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2024 Student Wellness Platform</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
